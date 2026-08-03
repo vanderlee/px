@@ -118,4 +118,5 @@ QUnit.test("quantities", function(assert) {
 	assert.equal($.px("1.0em"), 16, 'px');
 	assert.equal($.px(".1em"), 1.6, 'px');
 	assert.equal($.px("0.1em"), 1.6, 'px');
+	assert.equal($.px("2PX"), 2, 'uppercase unit');
 });

@@ -40,7 +40,7 @@
 	
 		var m		= /^([-+]?\d*\.?\d*)(\D*)$/i.exec(size),
 			length	= (size && m != null && m[1])? m[1] : 1,
-			unit	= (size && m != null && m[2])? m[2] : 'em',
+			unit	= ((size && m != null && m[2])? m[2] : 'em').toLowerCase(),
 			px		= 0;
 
 		switch (unit) {
