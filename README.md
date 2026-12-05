@@ -2,6 +2,13 @@ jQuery.px
 =========
 Version 1.2
 
+## Plain JavaScript
+
+Load `jquery.px.js`, then call `px('2in')` or
+`px('200%', document.querySelector('#here'))`. CommonJS callers can import the
+same function. The `$.px()` and `$(element).px()` adapters register when
+jQuery is already loaded, or can be installed with `px.install(jQuery)`.
+
 Copyright (c) 2011-2015 Martijn W. van der Lee
 Licensed under the MIT.
 
