@@ -1,5 +1,5 @@
 /*! px
- * Copyright (c) 2011-215 Martijn W. van der Lee
+ * Copyright (c) 2011-2026 Martijn W. van der Lee
  * Licensed under the MIT.
  */
 /* Measure an amount of CSS3 units in pixels, relative to a specified context if available.
